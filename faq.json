@@ -1,0 +1,30 @@
+[
+  {
+    "id": "waktu_masuk",
+    "title": "Berapa lama top-up masuk?",
+    "keywords": ["lama", "masuk", "diamond", "koin", "proses", "menit"],
+    "answer": "Sebagian besar pesanan top-up diproses otomatis dalam 1 hingga 5 menit setelah pembayaran terkonfirmasi. Jika belum masuk setelah 15 menit, silakan periksa status transaksi atau hubungi spesialis.",
+    "suggested_dept": "programmer"
+  },
+  {
+    "id": "cek_id",
+    "title": "Cara menemukan User ID & Server ID",
+    "keywords": ["user id", "server id", "zone id", "id game", "profil"],
+    "answer": "Buka profil atau pengaturan akun di dalam game kamu, lalu lihat ID Pemain/Akun yang tertera. Pastikan penulisannya sudah benar sebelum bayar.",
+    "suggested_dept": "product"
+  },
+  {
+    "id": "salah_id",
+    "title": "Salah memasukkan User ID / Server ID",
+    "keywords": ["salah id", "salah user", "salah server", "keliru id", "typo id"],
+    "answer": "Segera hubungi layanan produk dan sertakan nomor pesanan serta ID yang benar. Jika pesanan belum terproses, tim produk akan membantu mengecek kemungkinannya.",
+    "suggested_dept": "product"
+  },
+  {
+    "id": "gagal_bayar",
+    "title": "Saldo terpotong tapi status gagal / website error",
+    "keywords": ["terpotong", "gagal", "error", "website", "pembayaran", "checkout", "qris"],
+    "answer": "Coba muat ulang halaman atau cek riwayat transaksi kamu. Jika website atau pembayaran bermasalah, teruskan ke departemen Programmer melalui tombol di bawah.",
+    "suggested_dept": "programmer"
+  }
+]
